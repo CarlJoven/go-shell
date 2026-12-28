@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+# Re-include directories so Git can traverse them
+!*/
+
+# Re-include files that have an extension
+!*.*
+
+# Ignore windows executable file
+*.exe
